@@ -42,3 +42,4 @@ print("R2:", r2_score(y_test, preds))
 - `utils/loss.py` — loss helpers.
 - `utils/metrics.py` — evaluation metrics.
 - `experiments/exp1.py` — example experiment script.
+# linear-regression-from-scratch
